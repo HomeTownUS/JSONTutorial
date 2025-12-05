@@ -69,8 +69,7 @@ fun Greeting(modifier: Modifier = Modifier) {
 
 @Serializable
 data class MyData(
-    val name: String,
-    val grades: List<Int>
+    val name: String
     )
 
 fun save(context: Context, text: String){
